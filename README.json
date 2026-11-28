@@ -38,8 +38,8 @@
             "id": 478323774,
             "language": "Cooklang",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T09:31:33Z",
-            "open_issues": 316,
+            "last_commit": "2026-11-28T15:43:13Z",
+            "open_issues": 315,
             "owner": "nicholaswilde",
             "repo": "recipes",
             "stars": 51,
@@ -644,7 +644,7 @@
             "id": 169710879,
             "language": "Cooklang",
             "license": null,
-            "last_commit": "2026-11-27T06:40:34Z",
+            "last_commit": "2026-11-28T06:14:09Z",
             "open_issues": 0,
             "owner": "ngalaiko",
             "repo": "galaiko.rocks",
@@ -805,7 +805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T21:57:24.541Z",
+    "last_updated": "2026-11-28T20:54:26.716Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of cookbooks and recipes involving the use of the cooklang recipe markup language",
