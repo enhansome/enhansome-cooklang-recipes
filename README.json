@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "dubadub",
             "repo": "cookbook",
-            "stars": 30,
+            "stars": 31,
             "topics": [
               "cooklang"
             ]
@@ -644,7 +644,7 @@
             "id": 169710879,
             "language": "Cooklang",
             "license": null,
-            "last_commit": "2026-11-28T06:14:09Z",
+            "last_commit": "2026-11-29T05:33:12Z",
             "open_issues": 0,
             "owner": "ngalaiko",
             "repo": "galaiko.rocks",
@@ -805,7 +805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T20:54:26.716Z",
+    "last_updated": "2026-11-29T21:17:03.139Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of cookbooks and recipes involving the use of the cooklang recipe markup language",
